@@ -2,6 +2,8 @@
 
 Offline Hindi and English voice typing for NVDA. Made by **Smart and Accessible Tech with Kashwi** for visually impaired students who type slowly and need fully offline dictation, for example during semester exams on laptops where internet is not allowed but voice typing is permitted.
 
+**Setup and demo video:** https://youtu.be/kXu5Xrrl7Tg
+
 Adapted from **TypeTalk AI** by Md Hridoy Sheikh (https://github.com/hridoyhub/TypeTalk-AI-NVDA-Addon), licensed under GPL-3.0-or-later. This is not an upstream release.
 
 ## What it does
